@@ -1,3 +1,2 @@
 version: 1
-ignore:
-  - demo_ignored.py
+enabled: false
